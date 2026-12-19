@@ -2,6 +2,8 @@
 
 A fast, tactile one-tap gravity-flipping arcade runner built as a single zero-dependency HTML file (`index.html`). Flip gravity between floor and ceiling to thread oncoming blocks, chain close calls into flow multipliers, collect shards, unlock cosmetics, and push your high score across phones, tablets, and desktops.
 
+**[Play live on GitHub Pages →](https://tec-ritam.github.io/flipside/)**
+
 ## Preview
 
 <p align="center">
